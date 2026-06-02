@@ -1,0 +1,23 @@
+.navbar{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: azure;
+}
+.nav-link{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    cursor: pointer;
+
+}
+.nav-link li{
+    font-size: 1.3rem;
+
+}
+.logo{
+    font-size: medium;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: blue;
+}
